@@ -1,5 +1,3 @@
-**Hello!**
-
 Thanks for helping us improve the Antwerp design system. Please take a look at the following options:
 
 ## You want to report a bug or suggest a new feature?
